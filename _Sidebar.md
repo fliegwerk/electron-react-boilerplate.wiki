@@ -1,3 +1,9 @@
+## Navigation
+- [Home](https://github.com/fliegwerk/electron-react-boilerplate/wiki)
+- [FAQs](https://github.com/fliegwerk/electron-react-boilerplate/wiki/FAQ)
+
+## Information
+
 [![Build status](https://img.shields.io/github/workflow/status/fliegwerk/electron-react-boilerplate/CI)](https://github.com/fliegwerk/electron-react-boilerplate/actions?query=workflow%3ACI)
 
 [![License](https://img.shields.io/github/license/fliegwerk/electron-react-boilerplate)](https://github.com/fliegwerk/electron-react-boilerplate)
