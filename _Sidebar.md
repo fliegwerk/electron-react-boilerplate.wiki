@@ -2,6 +2,7 @@
 - [Home](https://github.com/fliegwerk/electron-react-boilerplate/wiki)
 - [FAQs](https://github.com/fliegwerk/electron-react-boilerplate/wiki/FAQ)
 - [Recipes](https://github.com/fliegwerk/electron-react-boilerplate/wiki/Recipes)
+- [Project Commands](https://github.com/fliegwerk/electron-react-boilerplate/wiki/Project-Commands)
 
 ## Using the badge
 If you use this boilerplate, please consider using its badge in your `README.md`:
