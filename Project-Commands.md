@@ -1,6 +1,6 @@
 # Project Commands
 
-Here are all command listed that can be used in the default project with an in-depth description about their behaviour.
+Here are all commands listed that can be used in the default project with a short description about their behavior.
 
 To call one of the following scripts, replace the first part namely `npm:` with `npm run ` to execute a defined script.
 
@@ -15,9 +15,9 @@ Before the app can be started in development mode, it first must compile the Typ
 This is done via the [`npm:prestart`](#npmprestart) script in the `package.json`.
 
 After the compilation in prestart is done, there are two npm scripts started concurrently, the [`npm:start:main`](#npmstartmain) and the [`npm:start:renderer`](#npmstartrenderer).
-If one of the processes exits, the other process with be stopped, too.
+If one of the processes stops, the other process with be stopped, too.
 
-This two processes start the webpack development server from `react-scripts` and the Electron app.
+This two processes start the webpack development server from `react-scripts` and the Electron application.
 
 ## `npm:start:main`
 
@@ -53,8 +53,8 @@ All code will be packages to the `build` folder in the `preload.js` script which
 
 ## `npm:build:renderer`
 
-Builds the React app for production to the `build` folder.
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the React app in production mode to the `build` folder.
+It correctly bundles React and optimizes the build for the best performance.
 
 It calls the build part from `react-scripts` to packages the React app.
 
@@ -84,9 +84,9 @@ ESLint can be configured through the property `eslintConfig` in the `package.jso
 
 ## `npm:package`
 
-Builds the app described the [`npm:build`](#npmbuild) step and creates packages for different operating systems.
+Builds the app as described in [`npm:build`](#npmbuild) and creates packages for different operating systems.
 
-To package for only one operating system there are separate command for each architecture:
+To package for only one operating system there are separate commands for each architecture:
 
 | command                                 | operating system |
 | --------------------------------------- | ---------------- |
@@ -96,12 +96,12 @@ To package for only one operating system there are separate command for each arc
 
 ## `npm:package:linux`
 
-Builds the app described in the [`npm:build`](#npmbuild) step and creates packages for Linux like operating systems.
+Builds the app as described in [`npm:build`](#npmbuild) and creates packages for Linux like operating systems.
 
 ## `npm:package:win`
 
-Builds the app described in the [`npm:build`](#npmbuild) step and creates packages for Windows like operating systems.
+Builds the app as described in [`npm:build`](#npmbuild) and creates packages for Windows like operating systems.
 
 ## `npm:package:mac`
 
-Builds the app described in the [`npm:build`](#npmbuild) step and creates packages for macOS like operating systems.
+Builds the app as described in [`npm:build`](#npmbuild) and creates packages for macOS like operating systems.
